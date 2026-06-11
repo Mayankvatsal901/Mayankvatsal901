@@ -1,6 +1,15 @@
 # Mayank Vatsal
 
 ### B.Tech Computer Science Student at IMS Engineering College, Ghaziabad (2023–2027)
+# Hi there, I'm Mayank Vatsal 👋
+
+### B.Tech Computer Science Student | MERN Stack Developer | Backend Engineering Enthusiast
+
+📍 Ghaziabad, India
+🎓 IMS Engineering College (2023–2027)
+💼 Backend Developer Intern @ Quadrant System Technologies
+🏆 TCS CodeVita Round 2 Qualifier
+🧠 500+ DSA Problems Solved | LeetCode Rating: 1600+
 
 Passionate about Software Development, Backend Engineering, and building scalable web applications. Focused on MERN Stack Development, Microservices Architecture, and strengthening problem-solving skills through Data Structures & Algorithms.
 
