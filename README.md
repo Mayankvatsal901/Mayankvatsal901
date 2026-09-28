@@ -7,9 +7,9 @@
 
 📍 Ghaziabad, India
 🎓 IMS Engineering College (2023–2027)
-💼 Backend Developer Intern @ Quadrant System Technologies
+💼 SDE-1 Intern @ Tanzita System
 🏆 TCS CodeVita Round 2 Qualifier
-🧠 500+ DSA Problems Solved | LeetCode Rating: 1600+
+🧠 800+ DSA Problems Solved on LeetCode & GFG | LeetCode Rating: 1600+
 
 Passionate about Software Development, Backend Engineering, and building scalable web applications. Focused on MERN Stack Development, Microservices Architecture, and strengthening problem-solving skills through Data Structures & Algorithms.
 
@@ -19,13 +19,13 @@ Passionate about Software Development, Backend Engineering, and building scalabl
 
 🚀 Exploring Full-Stack Development, Backend Systems, and Modern Software Architecture
 
-💻 Skilled in Java, JavaScript, Node.js, Express.js, React.js, MongoDB, PostgreSQL, and Docker
+💻 Skilled in Java, JavaScript, Node.js, Express.js, React.js, MongoDB, PostgreSQL, Docker, Kafka, and RabbitMQ
 
-🧠 Solved 500+ DSA problems across coding platforms with a LeetCode rating of 1600+
+🧠 Solved 800+ DSA problems across LeetCode and GFG with a LeetCode rating of 1600+
 
 🏆 Qualified Round 2 of TCS CodeVita 2025
 
-📈 Backend Developer Intern at Quadrant System Technologies, contributing to scalable APIs, database integration, and microservices-based applications
+📈 SDE-1 Intern at Tanzita System, contributing to scalable APIs, database integration, and microservices-based applications
 
 🔨 Building real-world applications that combine performance, security, and scalability
 
@@ -51,7 +51,7 @@ MongoDB • PostgreSQL • MySQL • SQLite
 
 ### Tools & Technologies
 
-Docker • Git • Postman • Linux • Figma • VS Code
+Docker • Kafka • RabbitMQ • Git • Postman • Linux • Figma • VS Code
 
 ---
 
@@ -69,25 +69,25 @@ A full-stack healthcare appointment booking platform enabling secure authenticat
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Tailwind CSS
 
-### OneVote V2
+### AgriShield
 
-A secure microservices-based digital voting platform featuring biometric authentication, API Gateway architecture, Redis-powered communication, and tamper-resistant audit logging.
+A secure farmer–buyer contract marketplace that lets farmers and buyers create and manage trusted agreements. It features multilingual language-to-language conversion and a text-to-voice pipeline, so farmers can read and hear contract details in their own language.
 
-**Tech Stack:** FastAPI, PostgreSQL, Redis, Docker, ArcFace, Microservices
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Docker, Kafka, RabbitMQ, Text-to-Speech & Translation APIs
 
 ---
 
 ## Currently Learning
 
-• System Design Fundamentals
+- System Design Fundamentals
 
-• Advanced Backend Development
+- Advanced Backend Development
 
-• Cloud Technologies & Deployment
+- Cloud Technologies & Deployment
 
-• Scalable Microservices Architecture
+- Scalable Microservices Architecture
 
-• Advanced Data Structures & Algorithms
+- Advanced Data Structures & Algorithms
 
 ---
 
@@ -102,4 +102,3 @@ A secure microservices-based digital voting platform featuring biometric authent
 ---
 
 ### “I enjoy building scalable software solutions, solving complex problems, and continuously learning technologies that create real-world impact.”
-
